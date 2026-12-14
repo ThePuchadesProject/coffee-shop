@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./public/favicon.ico" alt="Coffee Shop Logo" width="64" />
+  <img src="./public/logo.png" alt="Coffee Shop Logo" width="64" />
   <h1>Coffee Shop — Order & Tip Calculator</h1>
   <p><a href="#english">English</a> | <a href="#español">Español</a></p>
 </div>
